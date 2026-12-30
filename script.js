@@ -298,7 +298,7 @@ fetch('https://api.github.com/users/amarjithamar/repos?per_page=100&sort=pushed'
   .then(r => r.ok ? r.json() : [])
   .then(repos => {
     const known = new Set(projects.map(p => p.dataset.repo.toLowerCase()));
-    const fresh = repos.filter(r => !r.fork && !known.has(r.name.toLowerCase()));
+    const fresh = repos.filter(r => !r.fork && r.name !== 'portfolio' && !known.has(r.name.toLowerCase()));
     if (!fresh.length) return;
     fresh.forEach((r, n) => {
       const p = projects[n % projects.length].cloneNode(true), text = $$('.info p', p);
