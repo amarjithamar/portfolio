@@ -28,7 +28,7 @@ const SKILLS = {
 };
 const TOPICS = [
   { keys: ['who', 'about', 'yourself', 'introduce', 'introduction', 'summary', 'background', 'amarjith'], weight: 1,
-    say: 'Amarjith is an AI Engineer who trains vision and language models and turns them into working apps. That includes a 3-month internship at Design Direct UK, a master\'s degree with a CGPA of 8.6, and five public projects.', chips: ['Show me the projects', 'What are the main skills?', 'Tell me about the internship'] },
+    say: 'Amarjith is an AI/ML Engineer who trains vision and language models and turns them into working apps. That includes a 3-month internship at Design Direct UK, a master\'s degree with a CGPA of 8.6 frpm APJ Abdul Kalam Technological University, and five public projects.', chips: ['Show me the projects', 'What are the main skills?', 'Tell me about the internship'] },
   { keys: ['project', 'projects', 'portfolio', 'built', 'build', 'repo', 'repos', 'github', 'apps', 'made'],
     say: 'There are five projects on GitHub: an energy audit system, a fire safety assistant, network intrusion detection, Sentinel AI for personal security, and YouTube comment sentiment. Which one would you like to hear about?', links: [{ text: 'Go to Work', href: '#work' }], chips: ['Energy audit', 'Fire safety', 'Intrusion detection', 'Sentinel AI', 'YouTube sentiment'] },
   { keys: ['skill', 'skills', 'stack', 'tech', 'technology', 'technologies', 'tools', 'strengths', 'good at'],
@@ -36,7 +36,7 @@ const TOPICS = [
   { keys: ['experience', 'internship', 'intern', 'job', 'worked', 'company', 'design direct', 'floorplan', 'floorplans', 'kitchen', 'professional'],
     say: 'Amarjith was an AI/ML Engineer Intern at Design Direct UK from June to September 2026. The work was training YOLO models on more than 1000 floorplan images to judge whether a kitchen could become a bedroom, and benchmarking four vision architectures to choose the best.', links: [{ text: 'Go to Experience', href: '#experience' }], chips: ['What are the main skills?', 'How do I get in touch?'] },
   { keys: ['education', 'degree', 'study', 'studied', 'college', 'university', 'mca', 'bca', 'masters', 'cgpa', 'gpa', 'graduate', 'qualification', 'marks'],
-    say: 'Amarjith has a Master of Computer Applications from Nehru College of Engineering and Research Centre (KTU), finished in May 2026 with a CGPA of 8.6 out of 10, and a Bachelor of Computer Applications from V V College of Science and Technology (University of Calicut).', links: [{ text: 'Go to Education', href: '#experience' }] },
+    say: 'Amarjith has a Master of Computer Applications from Nehru College of Engineering and Research Centre (APJ Abdul Kalam Technological University), finished in May 2026 with a CGPA of 8.6 out of 10, and a Bachelor of Computer Applications from V V College of Science and Technology (University of Calicut).', links: [{ text: 'Go to Education', href: '#experience' }] },
   { keys: ['contact', 'email', 'mail', 'reach', 'touch', 'linkedin', 'message', 'connect', 'phone', 'call', 'number', 'whatsapp', 'talk'],
     say: 'Email is the best way: amarjithamarr@gmail.com. You can also connect on LinkedIn.', links: [{ text: 'Send an email', href: 'mailto:amarjithamarr@gmail.com' }, { text: 'Open LinkedIn', href: 'https://www.linkedin.com/in/amarjithamar' }] },
   { keys: ['hire', 'hiring', 'available', 'availability', 'open to', 'looking', 'role', 'opportunity', 'vacancy', 'notice', 'join', 'freelance', 'salary', 'relocate', 'remote', 'location', 'located', 'where', 'based', 'live'],
